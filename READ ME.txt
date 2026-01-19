@@ -1,0 +1,24 @@
+
+Description:
+This project is an online bookstore committed to supporting children in their fight against cancer. Alongside a selection of books and related items, the website facilitates donations to provide vital resources and assistance to children battling this disease. Readers are invited to turn their love of reading into a powerful force for hope and healing by purchasing items or donating directly through the platform.
+
+Technologies Used:
+HTML for the structure and content
+CSS for style and responsiveness
+JavaScript for functions
+
+How to Use:
+Open index.html in a web browser to enter the shop.
+Find the book you want to buy on the main page and add it to your cart.
+click on new arrivals to stay updated on the new collections coming up in our shop.
+Go to Famous Authors to no more about famous authors and explore many authors of different genres.
+Click on related items to explore the items we have that will help you enjoy your reading experience.
+Go to contact us to sign up in the website to heighten the quality of your experience and you'll find a small message about our shop and main goal of opening it.
+click "Donate Now" to contribute to the mission of supporting children after you have signed in to manage your orders and track your donation history.
+
+Features:
+Online Book Sales: Purchase a wide variety of books and related items.
+Donation Integration: Securely donate to help children and their families.
+Author Info: Explore detailed background information on various authors.
+Donation Counter: Displays real-time progress, currently at 100 donations.
+User Authentication: Sign-in functionality for a personalized experience.

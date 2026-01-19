@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.search-bar {
+  display: flex;
+  width: 400px;
+  max-width: 100%;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.search-bar button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 10px;
+}
+
+.header-links a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+}
+/* NAV */
+.nav{
+    display:flex;
+    padding: 50px;
+    background-color:white;
+    border:solid 8px none;
+    border-radius: 180px;
+    display:inline-block;
+    height:10px;
+    width:100%;
+    padding:0px 15px 25px 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.nav a{
+  padding:10px;
+  background-color: rgb(255, 129, 150);
+  border: 2px solid black;
+  border-radius: 20px;
+  color: black;
+   text-decoration: none;
+   font-weight: bold;
+   margin-left: auto;
+
+}
+.nav a:hover{
+  background-color: pink;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 40px;
+  background: #f2e8e8;
+  text-align: center;
+  background-image: url(https://www.shutterstock.com/image-vector/bookshelf-classic-novels-reading-book-260nw-2591862727.jpg);
+  height:200px;
+}
+
+
+
+.authors {
+  margin:50px;
+  border-radius: 20px;
+  background: #ffc0cb;
+  padding: 40px 20px;
+}
+
+.authors h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.author-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.author-text {
+  flex: 1;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.author-img {
+  flex-shrink: 0;
+  border: 1px solid black;
+  background-image: url(https://media.istockphoto.com/id/1393912497/vector/pink-watercolor-splash-background-with-line-art-rose.jpg?s=612x612&w=0&k=20&c=hl_I2tAWeoJKjTesDRzterx4h6EIDy8THPWeGoJzTjE=);
+  border-radius: 200px;
+}
+
+.author-img img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.author-card.reverse {
+  flex-direction: row-reverse;
+}
+
+@media (max-width: 768px) {
+  .author-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .author-img img {
+    width: 160px;
+    height: 160px;
+  }
+}
+.the_button{
+    margin:20px;
+    padding: 10px;
+    border:3px solid;
+    border-radius: 20px;
+    background-color: pink;
+}
+
+.the_button:active{
+  background-color: rgb(84, 84, 255);
+}
+/* FOOTER */
+.footer {
+  background: #222;
+  color: #ccc;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.footer h4 {
+  color: #fff;
+  margin-bottom: 10px;
+}

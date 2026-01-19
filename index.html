@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Store</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">Book Store</div>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Search your book..." />
+    <button>🔍</button>
+  </div>
+
+  <div class="header-links">
+    <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-bag-heart-fill" viewBox="0 0 16 16">
+  <path d="M11.5 4v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m0 6.993c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132"/>
+</svg></a>
+    <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-cart4" viewBox="0 0 16 16">
+  <path d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5M3.14 5l.5 2H5V5zM6 5v2h2V5zm3 0v2h2V5zm3 0v2h1.36l.5-2zm1.11 3H12v2h.61zM11 8H9v2h2zM8 8H6v2h2zM5 8H3.89l.5 2H5zm0 5a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0m9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0"/>
+</svg></a>
+  </div>
+</header>
+<br>
+<nav class="nav">
+    <a href="index.html" style="margin-left: 5px;">Home</a>
+    <a href="new.html">New Arrival</a>
+    <a href="writers.html">Famous Authors</a>
+    <a href="items.html">Related Items</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<br>
+<br>
+<br>
+<br>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Get Your New<br>Books Collection</h1>
+    <button id="orderBtn">Order Your Book Now</button>
+  </div>
+</section>
+
+<section class="section">
+  <h1 id="the_h1">All in One Book Store</h1>
+<br>
+<h2>Fiction books</h2>
+<br>
+  <div class="products" style="background-color:pink;">
+    
+    <div class="card" style="margin-right:10px;">
+      <img src="https://templates.mediamodifier.com/5db698f47c3dc9731647a4e9/fiction-novel-book-cover-template.jpg">
+      <h4>Never Ending...</h4>
+      <p class="price">$5.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1571423190i/41057294._UX160_.jpg">
+      <h4>Normal people</h4>
+      <p class="price">$8.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.squarespace-cdn.com/content/v1/53d9a06de4b084c4e8089ce0/622a9df6-d057-4b9f-8193-6a2bcd67894f/9780593356159-us.jpg">
+      <h4>The Maid</h4>
+      <p class="price">$15.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/1/1a/TheArtOfFiction.jpg">
+      <h4>David Lodge</h4>
+      <p class="price">$20.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card" style="margin-right:10px;">
+      <img src="https://assets.brightspot.abebooks.a2z.com/dims4/default/e777b70/2147483647/strip/true/crop/225x338+0+0/resize/253x380!/quality/90/?url=http%3A%2F%2Fabebooks-brightspot.s3.us-west-2.amazonaws.com%2F03%2F11%2F7b36af4deac8e39c039acdf0d813%2Fall-the-light-we-cannot-see.jpg">
+      <h4>The Light We ...</h4>
+      <p class="price">$18.00</p>
+      <button>Add to cart</button>
+    </div>
+  </div>
+  <br>
+  <h2>Historical Books</h2>
+  <br>
+  <div class="products" style="background-color:purple;">
+    
+    <div class="card" style="margin-right:10px;">
+      <img src="https://m.media-amazon.com/images/I/51NAVbHmeSL._AC_UF1000,1000_QL80_.jpg">
+      <h4>World History</h4>
+      <p class="price">$5.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://i5.walmartimages.com/seo/My-Homeschool-Book-of-Centuries-A-timeline-history-book-to-capture-maps-moments-and-memorable-people-through-the-ages-Paperback-9780980508765_eb445b65-6a6c-4724-bc4f-069ccbf6492a.ad76d4c24fa3769a80bd18ab0a1dcc70.jpeg">
+      <h4>Book of Centuries</h4>
+      <p class="price">$8.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1549120431i/43309802.jpg">
+      <h4>This Day In History</h4>
+      <p class="price">$15.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://mpd-biblio-covers.imgix.net/9781250408181.jpg?v=2&w=900&dpr=2">
+      <h4>History of Money</h4>
+      <p class="price">$20.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card" style="margin-left:10px;">
+      <img src="https://www.hurstpublishers.com/wp-content/uploads/2024/09/9781805262923-web.jpg">
+      <h4>Star And Key</h4>
+      <p class="price">$18.00</p>
+      <button>Add to cart</button>
+    </div>
+  </div>
+  <br>
+  <h2>Mystery Books</h2>
+  <br>
+  <div class="products" style="background-color:rgb(0, 153, 255);">
+    
+    <div class="card" style="margin-left:10px;">
+      <img src="https://img.buzzfeed.com/buzzfeed-static/static/2020-04/6/17/asset/003e4d892bb4/sub-buzz-1329-1586195709-9.jpg?downsize=700%3A%2A&output-quality=auto&output-format=auto">
+      <h4>Behind Closed...</h4>
+      <p class="price">$5.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://media1.popsugar-assets.com/files/thumbor/dGgSQGQL_2JUl6rQY6qfLvKWdPw=/fit-in/792x1188/filters:format_auto():upscale()/2021/02/22/183/n/43611095/83f1fc58be0a4626_9780807541517.jpg">
+      <h4>Keep This To...</h4>
+      <p class="price">$8.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://www.theglobeandmail.com/resizer/v2/44VZSTHW6BAF5C7EYYHO2NS53E.jpg?auth=b3d2081fae79cec8353ac2f010a5324e04dc27aceaab4de6193fd428bbc5ac71&width=600&quality=80">
+      <h4>World Of Curiosities</h4>
+      <p class="price">$15.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE90fWtk2iA3u1voKfOEiB9kWf5BXLyJ208g&s">
+      <h4>The Scammer</h4>
+      <p class="price">$20.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card" style="margin-right:10px;">
+      <img src="https://prodimage.images-bn.com/pimages/9781524714758_p0_v4_s192x300.jpg">
+      <h4>One Of Us Is Lying</h4>
+      <p class="price">$18.00</p>
+      <button>Add to cart</button>
+    </div>
+  </div>
+<br>
+<h2>Comedy Books</h2>
+<br>
+  <div class="products" style="background-color:orange">
+    
+    <div class="card" style="margin-left:10px;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3YG76rwe0eCieMA-PfkvrGhcD4FgJaq5MLw&s">
+      <h4>The Comedy Of Errors</h4>
+      <p class="price">$5.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckMr2c-M7GqeZVvlCYHE0R33FOKIaIMyAOA&s">
+      <h4>comedy:Reader In Comedy</h4>
+      <p class="price">$8.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/thumb/f/fd/William_Saroyan_-_The_Human_Comedy_%28novel%29.jpg/250px-William_Saroyan_-_The_Human_Comedy_%28novel%29.jpg">
+      <h4>The Human Comedy</h4>
+      <p class="price">$15.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQloZyaAFWRUcHPebhqPI9ukGR0C4x4W6bSvA&s">
+      <h4>comedy:The Joke Book</h4>
+      <p class="price">$20.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card" style="margin-right:10px;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR8IABb5YvCcQGoOewPCFVLSPkHZiHJh7qvA&s">
+      <h4>The First Rule Of Comedy</h4>
+      <p class="price">$18.00</p>
+      <button>Add to cart</button>
+    </div>
+  </div>
+   <br>
+  <h2>Horror Books</h2>
+  <br>
+  <div class="products" style="background-color:rgb(120, 248, 120)">
+    
+    <div class="card" style="margin-left:10px;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo5roRPvJ7R19CZ-En2MfgPhyoyRScSWvDtg&s">
+      <h4>The Demonic</h4>
+      <p class="price">$5.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://m.media-amazon.com/images/I/715qjNTdYML._UF1000,1000_QL80_.jpg">
+      <h4>Night of Terror</h4>
+      <p class="price">$8.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeUodewElyNofTNYy5AcvkVvoOBlaEegpyQg&s">
+      <h4>WITHERED</h4>
+      <p class="price">$15.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.mos.cms.futurecdn.net/picvpzxXDyuzsdDJWDc8b.jpg">
+      <h4>Amityville Horror</h4>
+      <p class="price">$20.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card" style="margin-right:10px;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_XqZ8vNz4jQ5UZmHwh1pNiYIn5B0KLwIIDg&s">
+      <h4>The Green Brain</h4>
+      <p class="price">$18.00</p>
+      <button>Add to cart</button>
+    </div>
+  </div>
+  <br>
+  <h2>Kids Books</h2>
+  <br>
+  <div class="products" style="background-color:yellow;">
+    
+    <div class="card" style="margin-left:10px;">
+      <img src="https://images.squarespace-cdn.com/content/v1/5493706de4b0ecaa4047b871/f1ac3e76-fca2-4a23-820f-6fa73450a933/When+Do+Hippos+Play+Cover+Thumbnail+Opt.jpeg">
+      <h4>When Do Hyppos Play</h4>
+      <p class="price">$5.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://www.storyberries.com/wp-content/uploads/2025/09/Bedtime-Stories-That-Face-Short-Stories-for-Kids-about-trying_1-1011x1024.jpg">
+      <h4>That Face: book for kids</h4>
+      <p class="price">$8.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://m.media-amazon.com/images/I/715PPAJwKsL._UF1000,1000_QL80_.jpg">
+      <h4>I Dont Want To Sleep</h4>
+      <p class="price">$15.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ebayimg.com/images/g/7eAAAOSwKBlncNfb/s-l1200.png">
+      <h4>My Safe Sleep Space</h4>
+      <p class="price">$20.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div class="card" style="margin-right:10px;">
+      <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1592450230i/54147052.jpg">
+      <h4>Bedtime Stories For Kids</h4>
+      <p class="price">$18.00</p>
+      <button>Add to cart</button>
+    </div>
+  </div>
+
+  <div class="info">
+    <div>🚚<br>Free Shipping</div>
+    <div>🔒<br>Secure Payment</div>
+    <div>💰<br>Risk Free</div>
+    <div>📦<br>No Contact Delivery</div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div>
+    <h4>Welcome</h4>
+  </div>
+
+  <div>
+    <h4>More About Store</h4>
+    <p>Music & Books<br>Gift Cards</p>
+  </div>
+
+  <div>
+    <h4>Important Links</h4>
+    <p>Orders<br>Downloads</p>
+  </div>
+
+  <div>
+    <h4>Contact Details</h4>
+    <p>info@bookstore.com</p>
+  </div>
+  <article>© 2025 The Joy of Reading | Made with ❤ and a love for books</article>
+</footer>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>

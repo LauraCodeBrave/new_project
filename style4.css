@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #fff;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.search-bar {
+  display: flex;
+  width: 400px;
+  max-width: 100%;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.search-bar button {
+  padding: 10px;
+  background: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.header-links {
+  display: flex;
+  gap: 15px;
+}
+
+.header-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 40px;
+  background-image: url(https://img.freepik.com/premium-photo/library-shelf-full-books_360032-1272.jpg);
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  padding: 12px 25px;
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* NAV */
+.nav{
+    display:flex;
+    padding: 50px;
+    background-color:white;
+    border:solid 8px none;
+    border-radius: 180px;
+    display:inline-block;
+    height:10px;
+    width:100%;
+    padding:0px 15px 25px 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.nav a{
+  padding:10px;
+  background-color: rgb(255, 129, 150);
+  border: 2px solid black;
+  border-radius: 20px;
+  color: black;
+   text-decoration: none;
+   font-weight: bold;
+   margin-left: auto;
+
+}
+.nav a:hover{
+  background-color: pink;
+}
+
+/* SECTION */
+.section {
+  margin: 40px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  position: relative;
+  text-align: center;
+}
+
+.the_items {
+  background-color: #f3f2f2;
+  padding: 20px;
+}
+
+
+/* BOOK SECTIONS */
+.object {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.object img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* GRID ITEMS */
+.object1 {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.object1 img {
+  width: 100%;
+  max-width: 180px;
+  height: 200px;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+
+/* ANIMATION */
+.pack{
+    position:absolute;
+    animation: pack 5s linear infinite;
+}
+@keyframes pack{
+    0%{right:0%;}
+    100%{right:100%;}
+}
+
+/* FOOTER */
+.footer {
+  background: #222;
+  color: #ccc;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  padding: 40px;
+  text-align: center;
+}
+
+.footer h4 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .search-bar {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .section {
+    margin: 20px;
+    padding: 20px;
+  }
+}

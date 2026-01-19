@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+<link href="style3.css" rel="stylesheet">  
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+       <div class="header">
+            <div class="logo">Book Store</div>
+
+            <div class="search-bar">
+            <input type="text" placeholder="Search your book..." />
+            <button>🔍</button>
+            </div>
+
+            <div class="header-links">
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-bag-heart-fill" viewBox="0 0 16 16">
+  <path d="M11.5 4v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m0 6.993c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132"/>
+</svg></a>
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-cart4" viewBox="0 0 16 16">
+  <path d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5M3.14 5l.5 2H5V5zM6 5v2h2V5zm3 0v2h2V5zm3 0v2h1.36l.5-2zm1.11 3H12v2h.61zM11 8H9v2h2zM8 8H6v2h2zM5 8H3.89l.5 2H5zm0 5a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0m9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0"/>
+</svg></a>
+            </div>
+        </div>
+    </header>
+    <br>
+<nav class="nav">
+    <a href="index.html" style="margin-left: 5px;">Home</a>
+    <a href="new.html">New Arrival</a>
+    <a href="writers.html">Famous Authors</a>
+    <a href="items.html">Related Items</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<br>
+<br>
+<br>
+<br>
+    <div class="background">
+        <video autoplay loop muted plays-inline class="background-clip">
+                <source src="my_book.mp4" type="video/mp4">
+            </video>
+    </div>
+
+
+<section class="box2">
+ <div class="section">
+  <h1 style="background-color:pink;">🌸Sign IN🌸</h1>
+        <br>
+  <div class="main_donate1">
+    <div class="the_input">
+     <form class="row g-3">
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Email</label>
+    <input type="email" class="form-control" id="inputEmail4">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Password</label>
+    <input type="password" class="form-control" id="inputPassword4" required>
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">Address</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress2" class="form-label">Address 2</label>
+    <input type="text" class="form-control" id="inputAddress2" placeholder="Apartment, studio, or floor">
+  </div>
+  <div class="col-md-6">
+    <label for="inputCity" class="form-label">City</label>
+    <input type="text" class="form-control" id="inputCity">
+  </div>
+  <div class="col-md-4">
+    <label for="inputState" class="form-label">State</label>
+    <select id="inputState" class="form-select">
+      <option selected>Choose...</option>
+      <option>...</option>
+    </select>
+  </div>
+  </div>
+  <div class="col-12" style="margin-top: 30px;" id="button1">
+    <button type="submit" class="btn btn-primary">Sign in</button>
+  </div>
+</form>
+</div>
+<div class="main_donate">
+<div class="Donate">
+   <p>This bookstore is committed to supporting children in their fight against cancer.<br>
+ Alongside a selection of books, donations are collected to provide vital resources and<br>
+ assistance to children battling this disease. Every contribution made at the shop directly<br>
+ helps improve the lives of these children and their families. Readers are invited to join <br>
+ the mission by donating during their next visit, turning a love of reading into a powerful <br>
+ force for hope and healing.We have collected <span id="donation-count-alert">100</span> donations<br>
+ to help them.Be the change and donate now.</p>
+<a href="#" id="donate"  class="btn btn-primary ml-auto">
+	Donate Now
+</a>
+</div></div>
+</div>
+</section>
+
+<footer class="footer">
+  <div>
+    <h4>Welcome</h4>
+    <p>Lorem ipsum dolor sit amet.</p>
+  </div>
+
+  <div>
+    <h4>More About Store</h4>
+    <p>Music & Books<br>Gift Cards</p>
+  </div>
+
+  <div>
+    <h4>Important Links</h4>
+    <p>Orders<br>Downloads</p>
+  </div>
+
+  <div>
+    <h4>Contact Details</h4>
+    <p>info@bookstore.com</p>
+  </div>
+  <article>© 2025 The Joy of Reading | Made with ❤ and a love for books</article>
+</footer>
+
+<!-- JavaScript -->
+<script src="script1.js"></script>
+</body>
+</html>
